@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "LabDesk.Infrastructure/1.0.0": {
+        "dependencies": {
+          "LabDesk.Application": "1.0.0",
+          "LabDesk.Domain": "1.0.0"
+        },
+        "runtime": {
+          "LabDesk.Infrastructure.dll": {}
+        }
+      },
+      "LabDesk.Application/1.0.0": {
+        "dependencies": {
+          "LabDesk.Domain": "1.0.0"
+        },
+        "runtime": {
+          "LabDesk.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "LabDesk.Domain/1.0.0": {
+        "runtime": {
+          "LabDesk.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LabDesk.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LabDesk.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LabDesk.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

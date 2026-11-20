@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LabDesk.API/LabDesk.API.csproj" />
+    <Project Path="src/LabDesk.Application/LabDesk.Application.csproj" />
+    <Project Path="src/LabDesk.Domain/LabDesk.Domain.csproj" />
+    <Project Path="src/LabDesk.Infrastructure/LabDesk.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LabDesk.UnitTests/LabDesk.UnitTests.csproj" />
+  </Folder>
+</Solution>
