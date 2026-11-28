@@ -1,9 +1,10 @@
 using LabDesk.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
+using LabDesk.Application.Common.Interfaces;
 
 namespace LabDesk.Infrastructure.Persistence;
 
-public class LabDeskDbContext : DbContext
+public class LabDeskDbContext : DbContext, ILabDeskDbContext
 {
     public LabDeskDbContext(DbContextOptions<LabDeskDbContext> options) : base(options) { }
 
