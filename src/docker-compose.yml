@@ -1,0 +1,33 @@
+services:
+  labdesk-db:
+    image: postgres:16-alpine
+    container_name: labdesk-postgres
+    restart: always
+    environment:
+      POSTGRES_DB: LabDeskDb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: SecretPassword123!
+    ports:
+      - "5432:5432"
+    volumes:
+      - labdesk_data:/var/lib/postgresql/data
+
+  labdesk-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: labdesk-backend
+    restart: always
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Host=labdesk-db;Port=5432;Database=LabDeskDb;Username=postgres;Password=SecretPassword123!
+      - Jwt__Key=LabDesk_Secret_Key_For_Jwt_Auth_Must_Be_Long_Enough_2026!
+      - Jwt__Issuer=LabDeskServer
+      - Jwt__Audience=LabDeskClient
+    ports:
+      - "8080:8080"
+    depends_on:
+      - labdesk-db
+
+volumes:
+  labdesk_data:
