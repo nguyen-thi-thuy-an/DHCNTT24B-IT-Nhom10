@@ -41,7 +41,7 @@ public class JwtTokenService : IJwtTokenService
             issuer: _config["Jwt:Issuer"] ?? "LabDeskServer",
             audience: _config["Jwt:Audience"] ?? "LabDeskClient",
             claims: claims,
-            expires: DateTime.UtcNow.AddMinutes(30), // Access Token hết hạn sau 30 phút
+            expires: DateTime.UtcNow.AddMinutes(30),
             signingCredentials: creds
         );
 
